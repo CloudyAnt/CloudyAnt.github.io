@@ -14,6 +14,8 @@ type: "about"
 
 ## [Gitee](https://gitee.com/itscloudy)
 
+## [GitLab](https://gitlab.com/iiim.cloudy)
+
 ---
 
 # 博客 | Blogs
