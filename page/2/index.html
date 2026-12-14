@@ -121,18 +121,18 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">16</span>
+          <span class="site-state-item-count">17</span>
           <span class="site-state-item-name">posts</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
           <a href="/categories/">
-        <span class="site-state-item-count">17</span>
+        <span class="site-state-item-count">16</span>
         <span class="site-state-item-name">categories</span></a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">31</span>
+        <span class="site-state-item-count">34</span>
         <span class="site-state-item-name">tags</span></a>
       </div>
   </nav>
@@ -157,6 +157,102 @@
     </div>
 
     <div class="main-inner index posts-expand">
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://cloudyant.github.io/2022/07/21/HexoRunOnGithubPages/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="name" content="柴家琪(CHAI Jiaqi)">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="柴家琪的博客 | Blog of ChaiJiaqi">
+      <meta itemprop="description" content="">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="undefined | 柴家琪的博客 | Blog of ChaiJiaqi">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/2022/07/21/HexoRunOnGithubPages/" class="post-title-link" itemprop="url">Hexo + GithubPages</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">Posted on</span>
+
+      <time title="Created: 2022-07-21 16:08:31" itemprop="dateCreated datePublished" datetime="2022-07-21T16:08:31+08:00">2022-07-21</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">Edited on</span>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">In</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Hexo/" itemprop="url" rel="index"><span itemprop="name">Hexo</span></a>
+        </span>
+          , 
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/Hexo/GitHub-Pages/" itemprop="url" rel="index"><span itemprop="name">GitHub Pages</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          Notes on building and deploying a Hexo blog to GitHub Pages, plus pinning posts
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/07/21/HexoRunOnGithubPages/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
 
     
 
@@ -202,7 +298,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -224,25 +320,15 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <p>An overview of redis.</p>
-<h2 id="Data-types"><a href="#Data-types" class="headerlink" title="Data types"></a>Data types</h2><p>Use cases of different data structure:</p>
-<ol>
-<li><strong>String</strong>: User info</li>
-<li><strong>Set</strong>: Intrests label; Common friends. </li>
-<li><strong>List</strong>: Message queue</li>
-<li><strong>Hash</strong>: Objects, like user data.</li>
-<li><strong>ZSet</strong>: Ranking</li>
-</ol>
-<h2 id="Persistance"><a href="#Persistance" class="headerlink" title="Persistance"></a>Persistance</h2><p>There are two core persistance mechanism, <strong>RDB</strong> and <strong>AOF</strong>.</p>
-<h3 id="RDB"><a href="#RDB" class="headerlink" title="RDB"></a>RDB</h3><p>RDB is Redis Dataabse. It take snapshot of data in memory and save it to <code>dump.rdb</code> at specific intervals. The output file is very small since it only contains the final state.</p>
-<p>But a significant drawback is that it might lose data if service shutdown before next snapshot.</p>
-<h3 id="AOF"><a href="#AOF" class="headerlink" title="AOF"></a>AOF</h3><p>Stands for <strong>Append-only file</strong>, that means each <strong>Write Command</strong> (Like SET, DEL) will be appended to the <code>appendonly.aof</code>. When redis restart, commands in it will be replay to recover data.</p>
-<p>You can decide to <em>always</em> write command to file immediately, or do it <em>everysec</em>, or take <em>no</em> action and let os decide, by set the <code>appendfsync</code>.</p>
-<p>Thanks to this mechanism, it hardly never lose data. But it also makes the AOF file much bigger than RDB file, and the service restart is slower due to the replay.</p>
-<h3 id="Hybrid"><a href="#Hybrid" class="headerlink" title="Hybrid"></a>Hybrid</h3><p>From redis 4.0, <strong>Hybrid Persistence</strong> was introduced.</p>
-<p>The magic happens at <strong>AOF Rewrite</strong>, that create a new AOF file, ‘compress’ data in memory to RDB format and add it to the head of the new file. Then all following AOF command will also write to the new file. </p>
-<p>It can be trigger by <code>BGREWRITEAOF</code> command or the AOF proportion is too big(controlled by auto-aof-rewrite-percentage and auto-aof-rewrite-min-size).</p>
-
+          Redis overview: data types, use cases, and RDB/AOF persistence
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/21/Redis/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
@@ -304,7 +390,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -326,30 +412,15 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h2 id="synchronized"><a href="#synchronized" class="headerlink" title="synchronized"></a>synchronized</h2><h3 id="Unlocked"><a href="#Unlocked" class="headerlink" title="Unlocked"></a>Unlocked</h3><p>There are two bit indicates lock status, <em>lock</em> initiated with 01 and <em>bias lock</em> initiated with 0. Now, every thread can access this object without competition.</p>
-<h3 id="Bias-Lock"><a href="#Bias-Lock" class="headerlink" title="Bias Lock"></a>Bias Lock</h3><p>After the <code>synchronized</code> block was compiled, a <code>monitorenter</code> and <code>moniterexit</code> opcode will be inserted at the begainning and ending repectivly.</p>
-<p>When thread A try to execute <code>monitorenter</code>, it try to update the <strong>bias lock</strong> to 1 by CAS and record it’s id in MarkWord. Afert this, the same thread can enter directly as long as the MarkWord not changed.</p>
-<h3 id="Lightwright-Lock"><a href="#Lightwright-Lock" class="headerlink" title="Lightwright Lock"></a>Lightwright Lock</h3><p>When thread B try to gain the lock, it will trigger the <em>bias lock revocation</em>. The revocation phase will STW, and check the state of thread A, if it’s exited the sync block, the lock will be recoveryed to unlocked state. Else the lock will be upgraded to <strong>lightweight lock</strong>.</p>
-<p>Upgrade process:</p>
-<ol>
-<li>Thread B create a <strong>Lock Record</strong> in it’s stack.</li>
-<li>Thread B use CAS to update the object MarkWord to the LockRecord in it’s stack.</li>
-<li>If CAS successful, thread B gained the lightweight lock, <em>lock</em> bit will be set to 00.</li>
-<li>Else, thread B will spin and with.</li>
-</ol>
-<h3 id="Heavyweight-Lock"><a href="#Heavyweight-Lock" class="headerlink" title="Heavyweight Lock"></a>Heavyweight Lock</h3><p>If the thread spin has failed too much times or it cost too much cpu resources, the lock will upgrade to <strong>heavyweight lock</strong>.</p>
-<p>Upgrade process:</p>
-<ol>
-<li>JVM create a ObjectMonitor object in heap.</li>
-<li>Object Markword will be updated to a pointer pointing to that ObjectMonitor, <em>lock</em> bit will be set to 10.</li>
-<li>Put all blocking threads to the <strong>EntryList</strong>, and wait for os dispath. This will trigger a switch from user mode to kernel mode, with maximum expenditure.</li>
-</ol>
-<h3 id="Whey-bias-lock-is-deprecated"><a href="#Whey-bias-lock-is-deprecated" class="headerlink" title="Whey bias lock is deprecated?"></a>Whey bias lock is deprecated?</h3><p>The Bias lock is deprecated in JDK15 and removed in JDK18. In morden app, competition is always fierce, the expensive STW of bias lock revocation become unacceptable.</p>
-<p>Other JVM optimization tech has reduce the benifits of bias lock:</p>
-<ol>
-<li>Lock Elimination.</li>
-</ol>
-
+          How Java synchronized works: bias lock, lightweight lock, and lock upgrade
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/12/JavaSync/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
@@ -411,7 +482,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -419,7 +490,7 @@
       </span>
       <span class="post-meta-item-text">In</span>
         <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/java/" itemprop="url" rel="index"><span itemprop="name">java</span></a>
+          <a href="/categories/Java/" itemprop="url" rel="index"><span itemprop="name">Java</span></a>
         </span>
     </span>
 
@@ -433,30 +504,15 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h2 id="Object"><a href="#Object" class="headerlink" title="Object"></a>Object</h2><h3 id="lifecycle"><a href="#lifecycle" class="headerlink" title="lifecycle"></a>lifecycle</h3><ol>
-<li>load related class</li>
-<li>allocate memory, and do calcluations in costructor</li>
-<li>live then became invisible or unreachable</li>
-<li>be collected by gc</li>
-<li>finalize and deallocate</li>
-</ol>
-<h3 id="Format-in-memory"><a href="#Format-in-memory" class="headerlink" title="Format in memory"></a>Format in memory</h3><p><strong>Headers</strong>:</p>
-<ol>
-<li>Mark word. Store runtime data, normally 8 bytes.</li>
-<li>Klass pointer. Ref to the class meta data in Method Area. If <code>-XX:+UseCompressedClassPointers</code> enabled, it will be compressed from 8 bytes to 4 bytes.</li>
-<li>Array length. Only exists when it’s array. Used to store size of array, 4 bytes.</li>
-</ol>
-<p><strong>Instance Data</strong>:<br>The business data in here. The order of them may be reordered by JVM, and ther super class fields appears before those in sub class.</p>
-<p><strong>Padding</strong>:<br>The Hostspot internal allocation strategy requires that the starting address of an object must be an integer multiple of 8 bytes, so JVM may append some meaningless chars.</p>
-<h2 id="Class"><a href="#Class" class="headerlink" title="Class"></a>Class</h2><h3 id="Delegation-Mode"><a href="#Delegation-Mode" class="headerlink" title="Delegation Mode"></a>Delegation Mode</h3><pre class="mermaid">flowchart LR
-cus[Custom CL] --> app[App/System CL] --> ext[Ext CL] --> boot[Bootstrap CL]
-
-boot -.-> ext -.-> app -.-> cus</pre>
-
-<p>Each class loader delegate the loading to it’s parent, if their parent cannot load, then it will try to load. This is called the <strong>Delegation Mode</strong>.</p>
-<p><code>Class.forName</code> use the classloader of current object, or the default app&#x2F;system classloader.</p>
-<p>By specifying a custom classloader, you may break the mode, for example, download a class from network.</p>
-
+          Java object lifecycle and in-memory layout: headers, mark word, and klass pointer
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/11/JavaClassAndObject/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
@@ -518,7 +574,7 @@ boot -.-> ext -.-> app -.-> cus</pre>
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -540,25 +596,15 @@ boot -.-> ext -.-> app -.-> cus</pre>
     
     
     <div class="post-body" itemprop="articleBody">
-          <h2 id="OOM"><a href="#OOM" class="headerlink" title="OOM"></a>OOM</h2><ol>
-<li>Analyze the heap to find the most instantiated object type.</li>
-<li>Follow the reference chain, find the the one cause the problem.</li>
-</ol>
-<h3 id="How-to-analyze-heap"><a href="#How-to-analyze-heap" class="headerlink" title="How to analyze heap?"></a>How to analyze heap?</h3><p><strong>Histogram</strong>:<br>use <code>jmap -histo:live 86737 | head -n 20</code> to print the top memory consumer</p>
-<p><strong>Dump &amp; Open in analying tool</strong>:</p>
-<ol>
-<li>Use <code>jmap -dump:live,format=b,file=heap.bin</code> to dump live objects in binary format to file heap.bin</li>
-<li>Open it in analying tool like Visual VM or MAT</li>
-</ol>
-<p><strong>Visual VM</strong>:<br>Connect the process in Visual VM, click ‘Heap Dump’, there will be a report generated</p>
-<h3 id="OOM-types"><a href="#OOM-types" class="headerlink" title="OOM types"></a>OOM types</h3><p>The possible OOM types are:</p>
-<ol>
-<li>Java heap space. Heap space not enough, possibly because of memory leak or big objects. </li>
-<li>Metaspace. Normally due to there are too much dynamic classes.</li>
-<li>GC overhead limit exceeded. Frequent gc with little space being squeezed out. Maybe it’s due to memory leak, or overall heap size is too small.</li>
-<li>Direct buffer memory. Buffer too small or buffer usage has no proper release. Always happens in nio network programming. Use <code>-XX:MaxDirectMemorySize</code> to adjust the size.</li>
-</ol>
-
+          Practical Java OOM and exception handling: heap analysis with jmap, VisualVM, and MAT
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/10/JavaExHandling/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
@@ -620,7 +666,7 @@ boot -.-> ext -.-> app -.-> cus</pre>
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -642,36 +688,15 @@ boot -.-> ext -.-> app -.-> cus</pre>
     
     
     <div class="post-body" itemprop="articleBody">
-          <p>Description of common built-in tools are <code>jps</code>, <code>jstat</code>, <code>jmap</code>, <code>jinfo</code>, <code>jhat</code>, <code>jstack</code>, <code>jconsole</code>.<br>Check <code>--help</code> of each command or go to the oracle <a target="_blank" rel="noopener" href="https://docs.oracle.com/en/java/javase/11/tools/index.html">offical docs</a> for a comprehensive explanation.</p>
-<h2 id="jps"><a href="#jps" class="headerlink" title="jps"></a>jps</h2><p>List pid of current running java process. </p>
-<p>If a machine has <code>jstatd</code> running, you can check it remotely by <code>jps $targetIp</code>. But make sure the 1099 and data-transfer port are open:</p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Assume that we are goint to use 1099 and 2026 port</span> </span><br><span class="line">jstatd -J-Djava.rmi.server.hostname=&lt;Public IP&gt; -p 1099 -J-Dcom.sun.management.jmxremote.port=2026 &amp;</span><br></pre></td></tr></table></figure>
-
-<h2 id="jstat"><a href="#jstat" class="headerlink" title="jstat"></a>jstat</h2><p>Monitor JVM statistics of multiple aspects.</p>
-<h3 id="gcutils"><a href="#gcutils" class="headerlink" title="gcutils"></a>gcutils</h3><p>Show the gc status. usage example: </p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Print gc info every 250ms, execute 7 <span class="built_in">times</span></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Both the interval and <span class="built_in">times</span> to <span class="built_in">print</span> are optional</span></span><br><span class="line">jstat -gcutils $pid 250 7</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>There is a <strong>CCS</strong> column in gctutils output, the means Compressed Class Space.<br>Most of the morden os are 64-bit, but the object pointers and class metadatas might not need 64-bit space, so they need such tech to be compressed.</p>
-</blockquote>
-<h2 id="jcmd"><a href="#jcmd" class="headerlink" title="jcmd"></a>jcmd</h2><p>Send diagnostic command requests to a running JVM. Use <code>jcmd $pid help</code> to show available commands for specifid process. For example:</p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Show gc heap info</span></span><br><span class="line">jcmd $pid GC.heap_info</span><br></pre></td></tr></table></figure>
-
-<blockquote>
-<p>The <strong>GC.heap_info</strong> shows the <em>commited</em> and <em>reservered</em> size, the former is the actually required space, the later is the virtual space.</p>
-</blockquote>
-<h2 id="jmap"><a href="#jmap" class="headerlink" title="jmap"></a>jmap</h2><p>Print details of a specific process. For example, you can dump the heap by:</p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Dump live objects <span class="keyword">in</span> binary format to file heap.bin</span></span><br><span class="line">jamp -dump:live,format=b,file=heap.bin $pid</span><br><span class="line"><span class="meta prompt_"></span></span><br><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Dump live objects <span class="keyword">in</span> histogram to file histo.data</span></span><br><span class="line">jmap -histo:live,file=/tmp/histo.data $pid</span><br></pre></td></tr></table></figure>
-
-<h2 id="jinfo"><a href="#jinfo" class="headerlink" title="jinfo"></a>jinfo</h2><p>Show everything about a process, even change some of them, for example:</p>
-<figure class="highlight shell"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="meta prompt_"># </span><span class="language-bash">Change the thread dump file path</span></span><br><span class="line">jinfo -flag HeapDumpPath=/var/log/dump $pid</span><br></pre></td></tr></table></figure>
-
-<p>Use <code>jcmd $pid VM.flags -all</code> to show all possible flags of that process.</p>
-<h2 id="jstack"><a href="#jstack" class="headerlink" title="jstack"></a>jstack</h2><p>Print thread stack info, that contains thread status and resources usage info.</p>
-<h2 id="jconsole"><a href="#jconsole" class="headerlink" title="jconsole"></a>jconsole</h2><p>A GUI statistics monitor</p>
-<h2 id="jhsdb"><a href="#jhsdb" class="headerlink" title="jhsdb"></a>jhsdb</h2><p>Stands for java hostspot debugger.</p>
-<h2 id="javap"><a href="#javap" class="headerlink" title="javap"></a>javap</h2><p>Disassemble a class file so user can inspect the bytecode and internal structure.</p>
-
+          Overview of common JDK tools: jps, jstat, jmap, jinfo, jhat, jstack, and jconsole
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/10/JavaTools/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
@@ -733,7 +758,7 @@ boot -.-> ext -.-> app -.-> cus</pre>
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">Edited on</span>
-      <time title="Modified: 2026-06-05 16:16:59" itemprop="dateModified" datetime="2026-06-05T16:16:59+08:00">2026-06-05</time>
+      <time title="Modified: 2026-12-14 10:48:00" itemprop="dateModified" datetime="2026-12-14T10:48:00+08:00">2026-12-14</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -755,195 +780,15 @@ boot -.-> ext -.-> app -.-> cus</pre>
     
     
     <div class="post-body" itemprop="articleBody">
-          <p>Java GC fundamentals and modern collector internals.</p>
-<h2 id="JVM-Heap-Layout"><a href="#JVM-Heap-Layout" class="headerlink" title="JVM Heap Layout"></a>JVM Heap Layout</h2><p>The JVM heap is divided into two main areas:</p>
-<ul>
-<li><strong>Young Generation</strong>: Where newly allocated objects live. Split into:<ul>
-<li><strong>Eden</strong>: Most objects are allocated here.</li>
-<li><strong>Survivor S0 &#x2F; S1</strong>: Objects that survive a Young GC are copied between these two spaces. Each surviving object has an <em>age counter</em> incremented per GC cycle.</li>
-</ul>
-</li>
-<li><strong>Old Generation (Tenured)</strong>: Long-lived objects promoted from Young Gen after exceeding the age threshold (<code>-XX:MaxTenuringThreshold</code>, default 15).</li>
-<li><strong>Metaspace</strong> (off-heap): Stores class metadata. Replaced PermGen since Java 8.</li>
-</ul>
-<h2 id="Object-Lifecycle"><a href="#Object-Lifecycle" class="headerlink" title="Object Lifecycle"></a>Object Lifecycle</h2><ol>
-<li>New objects are allocated in <strong>Eden</strong>.</li>
-<li>When Eden fills up, a <strong>Minor GC</strong> (Young GC) is triggered. Live objects are copied to a Survivor space and their age increments.</li>
-<li>Objects exceeding the age threshold are <strong>promoted</strong> to Old Gen.</li>
-<li>When Old Gen fills up (or under certain collector-specific conditions), a <strong>Major GC</strong> or <strong>Full GC</strong> is triggered, collecting the whole heap.</li>
-</ol>
-<p>Cross-generational references (e.g. an Old Gen object referencing a Young Gen object) are tracked via a <strong>Card Table</strong> &#x2F; <strong>Remembered Set</strong>, so Minor GC does not need to scan all of Old Gen to find roots.</p>
-<h2 id="GC-Metrics"><a href="#GC-Metrics" class="headerlink" title="GC Metrics"></a>GC Metrics</h2><h3 id="Throughput"><a href="#Throughput" class="headerlink" title="Throughput"></a>Throughput</h3><p><code>(Total running time - GC time) / Total running time</code></p>
-<p>This simple formula is accurate for stop-the-world collectors like Serial and Parallel. For concurrent collectors such as CMS and G1, a parallel marking phase runs alongside application threads, which complicates the calculation. A more precise measure in CPU terms is <code>(Total CPU Cycles - GC CPU Cycles) / Total CPU Cycles</code>. In practice, people estimate by measuring business performance degradation during the concurrent phase.</p>
-<p>Ways to increase throughput:</p>
-<ol>
-<li><strong>Larger heap</strong>: Lower GC frequency, though each GC event may take longer.</li>
-<li><strong>Better GC algorithm</strong>: e.g., moving from Serial to Parallel or G1.</li>
-</ol>
-<p>Note that adding concurrency does not always increase throughput — thread-coordination overhead and Amdahl’s Law impose limits, especially on machines with few cores.</p>
-<h3 id="Latency-Pause-Time"><a href="#Latency-Pause-Time" class="headerlink" title="Latency (Pause Time)"></a>Latency (Pause Time)</h3><p>Also known as <strong>STW (Stop-The-World) time</strong> — the duration during which all application threads are suspended for GC work. This directly impacts application responsiveness.</p>
-<h3 id="Footprint"><a href="#Footprint" class="headerlink" title="Footprint"></a>Footprint</h3><p>Total memory consumed by the JVM process, including heap and off-heap areas (Metaspace, JIT code cache, etc.). Relevant in memory-constrained environments.</p>
-<h2 id="GC-Root-Tracing"><a href="#GC-Root-Tracing" class="headerlink" title="GC Root Tracing"></a>GC Root Tracing</h2><p><strong>GC Roots</strong> are the starting points for reachability analysis. Typically:</p>
-<ol>
-<li>Local variables and operand stack entries across all thread stacks</li>
-<li>Static fields and constants (class-level references)</li>
-<li>JNI references</li>
-</ol>
-<p>The GC traces the object reference graph from GC Roots. Any object that cannot be reached is eligible for collection.</p>
-<h2 id="Tri-color-Marking"><a href="#Tri-color-Marking" class="headerlink" title="Tri-color Marking"></a>Tri-color Marking</h2><h3 id="Process"><a href="#Process" class="headerlink" title="Process"></a>Process</h3><p>All objects start as <strong>white</strong>. Objects still white at the end of marking are collected.</p>
-<p>When an object is first visited, it is painted <strong>gray</strong> — visited, but its fields have not yet been scanned.</p>
-<p>Once all of an object’s fields are scanned, it is painted <strong>black</strong> — fully processed and will not be scanned again in this cycle.</p>
-<p>Because marking runs concurrently with application threads, two correctness problems can arise.</p>
-<h3 id="The-Floating-Garbage-Problem"><a href="#The-Floating-Garbage-Problem" class="headerlink" title="The Floating Garbage Problem"></a>The Floating Garbage Problem</h3><p>During marking, some already-marked (black) objects may become unreachable due to reference changes by the application. These “floating garbage” objects are missed in the current GC cycle and collected in the next one. This is generally acceptable.</p>
-<h3 id="The-Lost-Object-Problem"><a href="#The-Lost-Object-Problem" class="headerlink" title="The Lost Object Problem"></a>The Lost Object Problem</h3><p>A live object can be incorrectly collected when <strong>both</strong> conditions happen concurrently:</p>
-<ol>
-<li>A black object gains a reference to a white object.</li>
-<li>All gray objects that previously referenced that white object drop those references.</li>
-</ol>
-<p>The white object is never painted gray&#x2F;black and gets wrongly collected. The fix is to use a <strong>Write Barrier</strong> to record one of the two mutations:</p>
-<p><strong>Incremental Update</strong> (breaks condition 1 — used by CMS):<br>When a black object acquires a reference to a white object, record it.<br>After marking finishes, re-paint the recorded objects gray and re-scan them (Remark STW).</p>
-<p><strong>Snapshot At The Beginning (SATB)</strong> (breaks condition 2 — used by G1):<br>When a gray object is about to drop a reference to a white object, push that white object onto the SATB queue.<br>After marking finishes, during a Remark STW, process the SATB queue and paint those objects’ reference chains black.<br>This may produce more floating garbage but has lower re-scan overhead.</p>
-<p>The re-scan step in both approaches is called <strong>Remark</strong>.</p>
-<h2 id="Collectors"><a href="#Collectors" class="headerlink" title="Collectors"></a>Collectors</h2><h3 id="Serial-GC"><a href="#Serial-GC" class="headerlink" title="Serial GC"></a>Serial GC</h3><p>Single-threaded; stops all application threads during collection. Minimal overhead and simple implementation. Suitable for single-core environments or very small heaps.</p>
-<ul>
-<li>Young Gen: <strong>Serial</strong> (mark-copy)</li>
-<li>Old Gen: <strong>Serial Old</strong> (mark-sweep-compact)</li>
-</ul>
-<h3 id="Parallel-GC"><a href="#Parallel-GC" class="headerlink" title="Parallel GC"></a>Parallel GC</h3><p>Multi-threaded version of Serial. Uses multiple threads for GC work to maximize throughput. Was the default collector before Java 9.</p>
-<ul>
-<li>Young Gen: <strong>Parallel Scavenge</strong></li>
-<li>Old Gen: <strong>Parallel Old</strong></li>
-</ul>
-<h3 id="CMS"><a href="#CMS" class="headerlink" title="CMS"></a>CMS</h3><p><strong>Concurrent Mark-Sweep</strong>. Minimizes pause time by doing most marking work concurrently with application threads. Does not compact the heap, which causes memory fragmentation over time.</p>
-<p>Full GC (single-threaded, compacting) may be triggered if:</p>
-<ul>
-<li>Old Gen space is insufficient for promotion.</li>
-<li>No sufficiently large contiguous free space exists for a large object.</li>
-</ul>
-<p>Phases:</p>
-<ol>
-<li><strong>Initial Mark</strong> — Find root references. (STW)</li>
-<li><strong>Concurrent Mark</strong> — Traverse the reference graph. (Concurrent)</li>
-<li><strong>Remark</strong> — Re-scan mutated references via Incremental Update. (STW)</li>
-<li><strong>Concurrent Sweep</strong> — Reclaim dead objects. (Concurrent)</li>
-</ol>
-<blockquote>
-<p>CMS was deprecated in Java 9 and removed in Java 14.</p>
-</blockquote>
-<h3 id="G1"><a href="#G1" class="headerlink" title="G1"></a>G1</h3><p><strong>Garbage First</strong>. Splits the heap into equal-size <strong>Regions</strong> (~1–32 MB each). Each region can act as Eden, Survivor, or Old Gen at different times.</p>
-<p>Globally it is <strong>Mark-Sweep</strong> based; per-region it is <strong>Copying</strong> based — objects are evacuated to new regions, eliminating memory fragmentation.</p>
-<p>Normal operation involves <strong>Minor GC</strong> (Young-only) and <strong>Mixed GC</strong>. A <strong>Full GC</strong> is triggered only if G1 cannot reclaim space fast enough.</p>
-<h4 id="Mixed-GC"><a href="#Mixed-GC" class="headerlink" title="Mixed GC"></a>Mixed GC</h4><p>Triggered when Old Gen occupancy exceeds a threshold (<code>-XX:InitiatingHeapOccupancyPercent</code>, default 45%):</p>
-<ol>
-<li>Concurrent marking runs to determine region liveness.</li>
-<li>G1 selects the Old Gen regions with the most garbage (highest collection value).</li>
-<li>Mixed GC collects all Young regions plus a subset of those Old Gen regions.</li>
-</ol>
-<p>G1 spreads Old Gen collection across multiple Mixed GC cycles (<code>-XX:G1MixedGCCountTarget</code>, default 8) to stay within the pause target (<code>-XX:MaxGCPauseMillis</code>).</p>
-<h4 id="Humongous-Objects"><a href="#Humongous-Objects" class="headerlink" title="Humongous Objects"></a>Humongous Objects</h4><p>If an object’s size exceeds 50% of a region’s capacity, it is a <strong>Humongous Object</strong> and is allocated directly into one or more consecutive <strong>Humongous Regions</strong> (treated like Old Gen). Humongous objects are only collected during Mixed GC or Full GC.</p>
-<h3 id="ZGC"><a href="#ZGC" class="headerlink" title="ZGC"></a>ZGC</h3><p>The <a target="_blank" rel="noopener" href="https://docs.oracle.com/en/java/javase/25/gctuning/z-garbage-collector.html">ZGC</a> performs almost all work concurrently with application threads. Its goal is to keep STW pauses under a few milliseconds regardless of heap size.</p>
-<h4 id="Reference-Coloring"><a href="#Reference-Coloring" class="headerlink" title="Reference Coloring"></a>Reference Coloring</h4><p>ZGC stores GC state in <strong>bits of the reference pointer itself</strong> rather than in the object’s mark word or a separate bitmap. This technique is called <strong>Reference Coloring</strong>, and it only works with 64-bit references.</p>
-<p>In a 64-bit pointer, the lower 42 bits address the object; 4 middle bits encode the reference state (<code>marked0</code>, <code>marked1</code>, <code>remapped</code>, <code>finalizable</code>). Because mutating the state bits changes the virtual address, ZGC uses <strong>Multi-Mapping</strong> to ensure all those different virtual addresses map to the same physical memory page.</p>
-<h4 id="ZPage"><a href="#ZPage" class="headerlink" title="ZPage"></a>ZPage</h4><p>Similar to G1’s Region, but ZPages have three fixed size classes:</p>
-<table>
-<thead>
-<tr>
-<th>Type</th>
-<th>Size</th>
-<th>Object size range</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Small</td>
-<td>2 MB</td>
-<td>&lt; 256 KB</td>
-<td>Most numerous; relocated most frequently</td>
-</tr>
-<tr>
-<td>Medium</td>
-<td>32 MB</td>
-<td>256 KB – 4 MB</td>
-<td>Relatively stable</td>
-</tr>
-<tr>
-<td>Large</td>
-<td>N × 2 MB</td>
-<td>&gt; 4 MB</td>
-<td>Dynamic size; one object per page</td>
-</tr>
-</tbody></table>
-<p>Each ZPage has a <strong>Live Map</strong> bitmap that tracks object liveness by object offset within the page.</p>
-<h4 id="Marking-Phase"><a href="#Marking-Phase" class="headerlink" title="Marking Phase"></a>Marking Phase</h4><ol>
-<li><strong>STW</strong>: Find and mark root references.</li>
-<li><strong>Concurrent</strong>: Traverse the reference graph. <strong>Load Barriers</strong> mark any reference that is loaded but found to be unmarked.</li>
-<li><strong>STW</strong>: Handle edge cases (references modified during step 2).</li>
-<li>Each traversed reference sets <code>marked0</code> or <code>marked1</code> in the colored pointer, and the corresponding bit in the Live Map.</li>
-</ol>
-<h4 id="Relocation-Phase"><a href="#Relocation-Phase" class="headerlink" title="Relocation Phase"></a>Relocation Phase</h4><p><strong>Preparing</strong>:</p>
-<ol>
-<li>Scan all ZPages; select those with the most garbage (fewest surviving objects) into a <strong>Relocation Set</strong>.</li>
-<li>Reserve free ZPages as relocation targets.</li>
-</ol>
-<p><strong>Execution</strong>:</p>
-<ol>
-<li><strong>STW</strong>: Relocate all objects referenced by roots in the Relocation Set; update those root references.</li>
-<li><strong>Concurrent</strong>: Relocate remaining objects. Old-to-new address mappings are stored in a <strong>Forwarding Table</strong> per ZPage.</li>
-<li>Remaining stale references are fixed lazily during the next marking phase or by Load Barriers (see below).</li>
-</ol>
-<h4 id="Remapping"><a href="#Remapping" class="headerlink" title="Remapping"></a>Remapping</h4><p>When the application loads a reference pointing to an object that has been relocated, the <strong>Load Barrier</strong> intercepts it:</p>
-<ol>
-<li>If the <code>remapped</code> bit is set, return the reference as-is.</li>
-<li>Otherwise, look up the Forwarding Table, update the reference to the new address, set the <code>remapped</code> bit, and return it.</li>
-</ol>
-<p>This ensures all stale references are healed lazily without a separate STW fixup pass.</p>
-<h2 id="Collector-Comparison"><a href="#Collector-Comparison" class="headerlink" title="Collector Comparison"></a>Collector Comparison</h2><table>
-<thead>
-<tr>
-<th>Collector</th>
-<th>Primary Goal</th>
-<th>Heap Size</th>
-<th>Available Since</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>Serial</td>
-<td>Simple</td>
-<td>Small</td>
-<td>Java 1</td>
-<td>Single-threaded STW</td>
-</tr>
-<tr>
-<td>Parallel</td>
-<td>Throughput</td>
-<td>Medium</td>
-<td>Java 1.4</td>
-<td>Multi-threaded STW; default pre-Java 9</td>
-</tr>
-<tr>
-<td>CMS</td>
-<td>Low latency</td>
-<td>Medium</td>
-<td>Java 1.4</td>
-<td>Fragmentation; removed in Java 14</td>
-</tr>
-<tr>
-<td>G1</td>
-<td>Balanced</td>
-<td>Large</td>
-<td>Java 7</td>
-<td>Default since Java 9</td>
-</tr>
-<tr>
-<td>ZGC</td>
-<td>Sub-ms pauses</td>
-<td>Any</td>
-<td>Java 15 (prod)</td>
-<td>Best for large heaps or strict latency</td>
-</tr>
-</tbody></table>
-
+          Java GC fundamentals: heap layout, object lifecycle, and modern collector internals
+          <!--noindex-->
+            <div class="post-button">
+              <a class="btn" href="/2022/04/10/JavaGC/#more" rel="contents">
+                Read more &raquo;
+              </a>
+            </div>
+          <!--/noindex-->
+        
       
     </div>
 
