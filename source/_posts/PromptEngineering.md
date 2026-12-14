@@ -8,6 +8,7 @@ tags:
   - AI
   - Prompt Engineering
   - LLM
+excerpt: "Prompt engineering techniques: zero/few-shot, CoT, self-consistency, and related methods"
 ---
 
 > Inspired by this [site](https://www.promptingguide.ai/techniques)

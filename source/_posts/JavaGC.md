@@ -5,6 +5,7 @@ categories:
     - Java
 tags:
     - Language basic
+excerpt: "Java GC fundamentals: heap layout, object lifecycle, and modern collector internals"
 ---
 
 Java GC fundamentals and modern collector internals.

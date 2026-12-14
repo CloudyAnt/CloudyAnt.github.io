@@ -6,6 +6,7 @@ categories:
 tags:
   - Standard Stream
   - Redirection
+excerpt: "Linux stdin/stdout/stderr, file descriptors, and common redirection patterns"
 ---
 
 ## 标准数据流 (Standard Stream)

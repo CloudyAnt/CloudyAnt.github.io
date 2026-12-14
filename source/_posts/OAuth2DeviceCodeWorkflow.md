@@ -9,6 +9,7 @@ tags:
   - Device Code
   - CLI
   - Security
+excerpt: "OAuth2 Device Code grant flow for CLI and devices that cannot open a browser"
 ---
 
 ## 技术规范

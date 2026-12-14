@@ -5,6 +5,7 @@ category: Redis
 tags:
     - cache
     - redis
+excerpt: "Redis overview: data types, use cases, and RDB/AOF persistence"
 ---
 
 An overview of redis.

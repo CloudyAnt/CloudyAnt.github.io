@@ -5,6 +5,7 @@ categories:
     - Java
 tags:
     - Language basic
+excerpt: "How Java synchronized works: bias lock, lightweight lock, and lock upgrade"
 ---
 
 ## synchronized

@@ -2,9 +2,10 @@
 title: Java Class & Object
 date: 2022-04-11 16:11:00
 categories:
-    - java
+    - Java
 tags:
     - language basic
+excerpt: "Java object lifecycle and in-memory layout: headers, mark word, and klass pointer"
 ---
 
 ## Object

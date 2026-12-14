@@ -8,6 +8,7 @@ tags:
   - OAuth2
   - Authorization Code
   - Security
+excerpt: "OAuth2 Authorization Code grant flow with sequence diagram and related RFCs"
 ---
 
 > 借鉴了[这里](https://www.digitalocean.com/community/tutorials/an-introduction-to-oauth-2)

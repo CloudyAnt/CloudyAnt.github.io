@@ -9,6 +9,7 @@ tags:
   - Font
   - Encoding
   - Charset
+excerpt: "How fonts, character sets, and encodings work together to display text on the web"
 ---
 
 For text shown on the internet (blogs, instant messages, etc.), have you ever wondered how it is displayed?

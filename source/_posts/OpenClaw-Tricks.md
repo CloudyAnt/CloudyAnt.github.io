@@ -9,6 +9,7 @@ tags:
   - AI
   - Agent
   - Tools
+excerpt: "Practical OpenClaw tips: grant exec access and useful agent configuration tricks"
 ---
 
 

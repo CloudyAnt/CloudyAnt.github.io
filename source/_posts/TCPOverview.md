@@ -7,6 +7,7 @@ tags:
     - TCP
 categories:
     - Network
+excerpt: "What a TCP connection is in the kernel and why HTTP/2 multiplexing works"
 ---
 
 An overview of what a TCP connection is and why HTTP/2 multiplexing works.

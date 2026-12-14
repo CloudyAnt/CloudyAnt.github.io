@@ -5,6 +5,7 @@ categories:
     - Java
 tags:
     - Language basic
+excerpt: "Practical Java OOM and exception handling: heap analysis with jmap, VisualVM, and MAT"
 ---
 
 ## OOM

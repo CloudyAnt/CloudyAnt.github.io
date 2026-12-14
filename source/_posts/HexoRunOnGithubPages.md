@@ -8,6 +8,7 @@ tags:
   - Hexo
   - GitHub Pages
   - Static Site
+excerpt: "Notes on building and deploying a Hexo blog to GitHub Pages, plus pinning posts"
 ---
 
 # 

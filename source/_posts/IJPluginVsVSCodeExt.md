@@ -6,6 +6,7 @@ tags:
 categories:
   - IDE Plugin
 date: 2026-04-15 18:06:00
+excerpt: "Architecture comparison of IntelliJ Platform plugins and VS Code extensions for beginners"
 ---
 
 This article compares IntelliJ Platform plugins and VSCode extensions from an architecture view, for beginners.

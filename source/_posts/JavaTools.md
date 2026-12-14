@@ -5,6 +5,7 @@ categories:
     - Java
 tags:
     - Language basic
+excerpt: "Overview of common JDK tools: jps, jstat, jmap, jinfo, jhat, jstack, and jconsole"
 ---
 
 Description of common built-in tools are `jps`, `jstat`, `jmap`, `jinfo`, `jhat`, `jstack`, `jconsole`.
