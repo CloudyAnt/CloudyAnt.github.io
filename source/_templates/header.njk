@@ -1,0 +1,30 @@
+<a class="signature" href="{{ config.root }}" rel="home">
+  <svg viewBox="0 0 36 32" width="36" height="32" aria-hidden="true">
+    <path fill="#fc8558" d="M0 12 35 1 12 17Z"/>
+    <path fill="#b33b2c" d="M12 17 35 1 15 29Z"/>
+    <path fill="#ef5736" d="M15 20 35 1 28 31Z"/>
+  </svg>
+  Chai Jiaqi
+</a>
+<div class="contact">
+  {% for label, value in theme.social %}
+    {% set link = value.split('||') %}
+    <a href="{{ link[0] | trim }}" aria-label="{{ label }}" title="{{ label }}"><i class="{{ link[1] | trim }}" aria-hidden="true"></i></a>
+  {% endfor %}
+</div>
+
+{% if is_home() %}
+  {% if page.current == 1 %}
+    <div class="panorama">
+      <h1 lang="zh-CN">{{ title.split('|')[0] | trim }}</h1>
+      <p lang="zh-CN">{{ subtitle }}</p>
+      <a href="{{ url_for('about/') }}">About me <span aria-hidden="true">→</span></a>
+    </div>
+  {% endif %}
+  <div class="feed-heading">
+    <h2>{% if page.current == 1 %}Recent posts{% else %}Older posts{% endif %}</h2>
+    <a href="{{ url_for('archives/') }}">All posts ({{ site.posts.length }}) <span aria-hidden="true">→</span></a>
+  </div>
+{% elif is_archive() %}
+  <h1 class="archive-heading">{{ __('title.archive') }}</h1>
+{% endif %}
